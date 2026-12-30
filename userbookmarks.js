@@ -68,6 +68,7 @@ hoplax.bookmarks.push(
   { name: "póló szürke", url: "https://www.tisztaruhakat.hu/ferfi-klasszikus-polo/sotet-pala/L/", keyword:"polo" },
   { name: "", url: "", keyword:"" },
   { name: "Laptop 1", url: "https://www.usanotebook.hu/laptop/index.php?mode=useprm&tplDt=subcat|1||&prmID=3;;30|1040,2815,2816,2771x991|2989;561|936;;;;Linux", keyword:"lapt" },
+  { name: "pécsi sör", url: "https://pecsisor.hu/szallitasi-informaciok/", keyword:"pécs" },
   { name: "", url: "", keyword:"" },
   
   null // for your convenience, so can have the trailing commas in every line
