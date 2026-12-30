@@ -1,5 +1,5 @@
 hoplax.bookmarks.push(
-  { name: "bookmarks", url: "https://github.com/pelzgm/hoplax-bookmarks/edit/main/userbookmarks.js", keyword:"boo" },
+  { name: "bookmarks", url: "https://github.com/pelzgm/hoplax-bookmarks/edit/main/userbookmarks.js", keyword:"boo" }, 
   { name: "purge", url: "https://purge.jsdelivr.net/gh/pelzgm/hoplax-bookmarks@main/userbookmarks.js", keyword:"pu" },
   { name: "Bella István", url: "https://konyvtar.dia.hu/html/muvek/BELLA/", keyword:"bel" },
   { name: "Csukás", url: "https://konyvtar.dia.hu/html/muvek/CSUKAS/", keyword:"csuk" },
