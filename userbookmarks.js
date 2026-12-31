@@ -65,7 +65,7 @@ hoplax.bookmarks.push(
   { name: "Tisza", url: "https://tiszavilag.hu/dashboard/media", keyword:"tisz" },
   { name: "hangosk net", url: "https://www.hangoskonyv.net/", keyword:"hang" },
   { name: "hangosk eu", url: "https://hangoskonyv.eu/mek-hangoskonyv-teljes-lista/", keyword:"han eu" },
-  { name: "orosz veszt", url: "https://www.google.com/search?q=losses+of+the+russian+occupiers+in+ukraine+2026+december+24", keyword:"orosz" },
+  { name: "orosz veszt", url: "https://www.google.com/search?q=losses+of+the+russian+occupiers+in+ukraine+2026+january+1", keyword:"orosz" },
   { name: "google személyes", url: "https://myaccount.google.com/u/0/personal-info", keyword:"googsz" },
   { name: "póló szürke", url: "https://www.tisztaruhakat.hu/ferfi-klasszikus-polo/sotet-pala/L/", keyword:"polo" },
   { name: "", url: "", keyword:"" },
