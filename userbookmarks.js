@@ -71,6 +71,7 @@ hoplax.bookmarks.push(
   { name: "Laptop 1", url: "https://www.usanotebook.hu/laptop/index.php?mode=useprm&tplDt=subcat|1||&prmID=3;;30|1040,2815,2816,2771x991|2989;561|936;;;;Linux", keyword:"lapt" },
   { name: "pécsi sör", url: "https://pecsisor.hu/szallitasi-informaciok/", keyword:"pécs" },
   { name: "pécsi auchan", url: "https://auchan.hu/shop/search?q%5B%5D=p%25C3%25A9csi%2520s%25C3%25B6r", keyword:"auch" },
+  { name: "moly", url: "https://moly.hu/tagok/pelz", keyword:"mo" },
   { name: "", url: "", keyword:"" },
   
   null // for your convenience, so can have the trailing commas in every line
