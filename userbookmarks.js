@@ -59,7 +59,6 @@ hoplax.bookmarks.push(
   { name: "messeng köklu", url: "https://www.facebook.com/messages/t/8614760461871075?locale=hu_HU", keyword:"mess" },
   { name: "Török G", url: "https://www.facebook.com/torokgaborelemez/", keyword:"tör" },
   { name: "", url: "", keyword:"" },
-  { name: "katalog", url: "https://katalogus.vk-hajduboszormeny.bibl.hu/search/-/search/clearform", keyword:"kat" },
   { name: "Kindle Send", url: "https://www.amazon.com/sendtokindle", keyword:"kin" },
   { name: "Tisza", url: "https://tiszavilag.hu/dashboard/media", keyword:"tisz" },
   { name: "hangosk net", url: "https://www.hangoskonyv.net/", keyword:"hang" },
